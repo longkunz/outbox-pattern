@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OutboxPattern.Api/OutboxPattern.Api.csproj" />
+    <Project Path="src/OutboxPattern.AppHost/OutboxPattern.AppHost.csproj" />
+    <Project Path="src/OutboxPattern.Application/OutboxPattern.Application.csproj" />
+    <Project Path="src/OutboxPattern.Contracts/OutboxPattern.Contracts.csproj" />
+    <Project Path="src/OutboxPattern.Domain/OutboxPattern.Domain.csproj" />
+    <Project Path="src/OutboxPattern.Infrastructure/OutboxPattern.Infrastructure.csproj" />
+    <Project Path="src/OutboxPattern.ServiceDefaults/OutboxPattern.ServiceDefaults.csproj" />
+    <Project Path="src/OutboxPattern.Worker/OutboxPattern.Worker.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.agents/
+.codex/
+.codex-kit/
+AGENT_FLOW.md
+AGENTS.md
+ARCHITECTURE.md
